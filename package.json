@@ -1,5 +1,5 @@
 {
-  "name": "@akiojin/model-hub-mcp",
+  "name": "@iflow-mcp/model-hub-mcp",
   "version": "0.1.7",
   "description": "MCP server for fetching AI models from OpenAI, Anthropic, and Google",
   "main": "dist/index.js",
